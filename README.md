@@ -1,2 +1,2 @@
 # demo-repo
-this is a demo repo for git and github
+this is a demo repo for git and github.
